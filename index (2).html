@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arcadia Vault – Les meilleures offres de jeux vidéo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f0ff;--tx:#1d0f36;--mut:#5b4a7a;--sf:#fff;--ac:#d97a00;--ac2:#0a8fb0;--ln:#d9cdf0;--on:#1d0f36;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140a26;--tx:#f4ecff;--mut:#b7a6d6;--sf:#231240;--ac:#ffb938;--ac2:#3de0ff;--ln:#3a2466;--on:#140a26}}
+:root[data-theme="dark"]{--bg:#140a26;--tx:#f4ecff;--mut:#b7a6d6;--sf:#231240;--ac:#ffb938;--ac2:#3de0ff;--ln:#3a2466;--on:#140a26}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac2);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.4rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0}
+.logo{font:800 1.35rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.btn{display:inline-block;border:0;border-radius:999px;padding:.85rem 1.5rem;font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none;background:var(--ac);color:var(--on);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 2px var(--ln)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:1rem;min-height:calc(100svh - 4.5rem)}
+.hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:800;letter-spacing:-.03em}
+.hero p{max-width:34ch;color:var(--mut);font-size:1.2rem;margin:1.4rem 0 2rem}
+.row{display:flex;gap:.8rem;flex-wrap:wrap}
+.stage{height:480px;perspective:1300px;display:grid;place-items:center;position:relative}
+.stage::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--ac2),transparent 65%);opacity:.35;filter:blur(30px)}
+.tilt{transform-style:preserve-3d;transform:rotateX(calc(-12deg + var(--rx,0deg))) rotateY(var(--ry,0deg));transition:transform .25s}
+.ring{position:relative;width:170px;height:240px;transform-style:preserve-3d;animation:spin 30s linear infinite}
+.stage:hover .ring{animation-play-state:paused}
+@keyframes spin{to{transform:rotateY(360deg)}}
+.gc{position:absolute;inset:0;border-radius:18px;padding:1rem;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;box-shadow:0 20px 40px rgba(0,0,0,.35);overflow:hidden}
+.gc b{font:800 1.25rem/1.1 'Bricolage Grotesque',sans-serif}
+.gc small{opacity:.9}
+.gc::after{content:"";position:absolute;width:120%;height:60%;top:-20%;left:-10%;background:rgba(255,255,255,.18);transform:rotate(-14deg)}
+.gc{transform:rotateY(calc(var(--i)*45deg)) translateZ(300px)}
+section{padding:5rem 0}
+h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.8rem}
+.lead{color:var(--mut);max-width:52ch;margin:0 0 2.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem;perspective:900px}
+.card{background:var(--sf);border-radius:20px;overflow:hidden;box-shadow:0 14px 30px rgba(20,10,38,.18);transform:rotateX(var(--cx,0deg)) rotateY(var(--cy,0deg));transition:transform .2s;display:flex;flex-direction:column}
+.card .art{height:150px}
+.card div.b{padding:1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card h3{font-size:1.25rem}
+.card span{color:var(--mut);font-size:.9rem}
+.card a{margin-top:auto;padding-top:.7rem;font-weight:600;color:var(--ac2)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;counter-reset:s}
+.steps div{border-top:3px solid var(--ac);padding-top:1rem}
+.steps div::before{counter-increment:s;content:counter(s);font:800 2.4rem 'Bricolage Grotesque',sans-serif;color:var(--ac)}
+.steps h3{font-size:1.3rem;margin:.2rem 0 .4rem}
+.steps p{margin:0;color:var(--mut)}
+.cta{background:var(--sf);border-radius:28px;padding:clamp(1.8rem,5vw,3.5rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;box-shadow:inset 0 0 0 2px var(--ln)}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{flex:1 1 200px;border-radius:999px;border:2px solid var(--ln);background:var(--bg);color:var(--tx);padding:.85rem 1.2rem;font:inherit}
+#ok{min-height:1.6em;color:var(--ac2);margin:.6rem 0 0;font-weight:600}
+footer{padding:2.5rem 0 4rem;color:var(--mut);font-size:.9rem}
+#tr{position:fixed;inset:0;z-index:50;background:#0d0619;color:#fff;display:none;place-items:center;text-align:center;padding:2rem;background-image:radial-gradient(circle at 30% 20%,#5b21b6aa,transparent 50%),radial-gradient(circle at 80% 80%,#0891b2aa,transparent 50%)}
+#tr.on{display:grid}
+#tr h2{font-size:clamp(2.2rem,8vw,6rem);max-width:14ch;margin:0 auto;animation:pop .9s cubic-bezier(.2,.9,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateZ(-400px) scale(.6) rotateX(40deg)}}
+#tr .btn{position:absolute;top:calc(1rem + env(safe-area-inset-top,0px));right:1rem}
+#tr{perspective:900px}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.stage::after{content:"";position:absolute;bottom:34px;width:440px;height:70px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.5),transparent 70%);filter:blur(8px)}
+.gc{-webkit-box-reflect:below 8px linear-gradient(transparent 62%,rgba(255,255,255,.22));box-shadow:0 24px 50px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.4)}
+.cube{position:absolute;top:28px;right:6%;width:70px;height:70px;transform-style:preserve-3d;animation:cb 14s linear infinite;z-index:2}
+.cube i{position:absolute;inset:0;border:2px solid rgba(255,255,255,.65);background:linear-gradient(135deg,#ffb93877,#3de0ff66)}
+.cube i:nth-child(1){transform:translateZ(35px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(35px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(35px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(35px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(35px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(35px)}
+@keyframes cb{from{transform:rotateX(20deg) rotateY(0)}to{transform:rotateX(380deg) rotateY(360deg)}}
+.card .art{position:relative;perspective:400px;overflow:hidden}
+.card .art::after{content:"";position:absolute;inset:24% 30%;border-radius:22%;background:rgba(255,255,255,.28);box-shadow:inset 0 0 0 2px rgba(255,255,255,.55),0 12px 24px rgba(0,0,0,.3);transform:rotateX(55deg) rotateZ(20deg);animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:rotateX(55deg) rotateZ(200deg) translateZ(24px)}}
+#tr h2{background:linear-gradient(90deg,#fff,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
+#bar{position:absolute;left:0;bottom:0;height:4px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--ac2),var(--ac));animation:bar 15.2s linear forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.cube,.card .art::after,#bar{animation:none}}
+.tb{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}.tb input{flex:1 1 220px;border-radius:999px;border:2px solid var(--ln);background:var(--sf);color:var(--tx);padding:.85rem 1.2rem;font:inherit}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}.chip{border:0;border-radius:999px;padding:.5rem 1rem;background:var(--sf);color:var(--tx);box-shadow:inset 0 0 0 2px var(--ln);font:600 .9rem Figtree,sans-serif;cursor:pointer}.chip[aria-pressed=true]{background:var(--ac2);color:var(--on);box-shadow:none}
+.card{position:relative}.card::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.25),transparent 55%)}
+.card .r{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem}.card .r a{margin:0;padding:0}.hb{border:0;background:none;color:var(--ac);font-size:1.5rem;cursor:pointer;line-height:1}
+.art img,.gc img,.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.art:has(img)::after{display:none}
+.gc .sh{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.7));z-index:0}.gc small,.gc b{position:relative;z-index:1;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+#tc{position:absolute;inset:0;perspective:900px;pointer-events:none;display:grid;place-items:center;z-index:1}
+.tcard{position:absolute;width:150px;height:210px;border-radius:14px;overflow:hidden;color:#fff;padding:.8rem;display:flex;align-items:flex-end;font:800 1rem 'Bricolage Grotesque',sans-serif;box-shadow:0 20px 50px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.4)}.tcard b{position:relative}
+#tr h2{z-index:3}
+[hidden]{display:none!important}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;flex-wrap:wrap;gap:.6rem 1.2rem;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px)}
+.nl-w{display:flex;gap:1.3rem;flex:1;justify-content:center}.nl{text-decoration:none;color:var(--mut);font-weight:600}.nl:hover,.nl[aria-current=page]{color:var(--ac)}
+.term{margin-top:1.8rem;background:#0d0619;color:#b9f6ca;border-radius:14px;padding:1rem 1.2rem;font:.9rem/1.6 ui-monospace,Menlo,Consolas,monospace;box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 0 0 1px #3a2466;max-width:420px;min-height:6.6rem}.term pre{margin:0;white-space:pre-wrap;font:inherit}
+.rub{text-decoration:none;color:inherit}
+#au{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:rgba(10,4,24,.72);padding:1rem}
+.box{background:var(--sf);border-radius:24px;padding:2rem;display:grid;gap:.9rem;width:min(400px,100%);box-shadow:0 30px 80px rgba(0,0,0,.5)}.box h2{margin:0;font-size:1.8rem}.box input{border-radius:999px;border:2px solid var(--ln);background:var(--bg);color:var(--tx);padding:.85rem 1.2rem;font:inherit}
+@media (max-width:860px){.nl-w{order:3;width:100%;overflow-x:auto;justify-content:flex-start;flex:none}}
+@media (max-width:860px){.hero,.cta{grid-template-columns:1fr}.stage{height:380px;transform:scale(.72)}.hero{min-height:0}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}#tr h2{animation:none}.btn,.card,.tilt{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap">
+<nav><a class="logo" href="#accueil">Arcadia Vault</a><div class="nl-w"><a class="nl" href="#accueil">Accueil</a><a class="nl" href="#jeux">Jeux</a><a class="nl" href="#tech">Tech</a><a class="nl" href="#formations">Formations</a><a class="nl" href="#logiciels">Logiciels</a><a class="nl" href="#voyages">Voyages</a></div><div class="row"><button class="btn ghost" id="ab" type="button">Connexion</button><button class="btn" id="sb" type="button">Inscription</button></div></nav>
+<div class="view" data-v="accueil"><header class="hero">
+<div>
+<h1>Le bon jeu, au bon moment.</h1>
+<p>On repère les offres qui valent le coup. Vous achetez sur la boutique officielle.</p>
+<div class="row"><button class="btn" id="play">Voir la bande-annonce</button><a class="btn ghost" href="#jeux">Voir les offres</a></div>
+<div class="term" aria-hidden="true"><pre id="tt"></pre></div>
+</div>
+<div class="stage" id="stage"><div class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tilt" id="tilt"><div class="ring" id="ring"></div></div></div>
+</header>
+<section><h2>Toutes les rubriques</h2><div class="grid" id="rub"></div></section></div>
+<section class="view" id="pg" data-v="p" hidden></section>
+
+<section id="offres" class="view" data-v="jeux" hidden>
+<h2><span id="n"></span> jeux à explorer</h2>
+<p class="lead">Chaque bouton ouvre la page officielle du jeu. Le prix final s’affiche toujours chez le vendeur.</p>
+<div class="tb"><input id="q" type="search" placeholder="Chercher un jeu…" aria-label="Chercher un jeu"><button class="btn" id="rnd" type="button">Surprends-moi</button></div><div class="chips" id="chips"></div><p id="cnt" class="lead" style="margin:0 0 1rem"></p><div class="grid" id="grid"></div><p style="text-align:center;margin-top:2rem"><button class="btn ghost" id="more" type="button">Charger plus</button></p>
+</section>
+
+<section>
+<h2>Comment ça marche</h2>
+<p class="lead">Un site simple, honnête, et gratuit pour les joueurs.</p>
+<div class="steps">
+<div><h3>Nous choisissons</h3><p>Nous sélectionnons les jeux qui méritent votre argent.</p></div>
+<div><h3>Vous cliquez</h3><p>Le lien vous envoie directement vers la boutique officielle.</p></div>
+<div><h3>Vous jouez</h3><p>Si vous achetez, nous touchons une petite commission. Vous ne payez rien de plus.</p></div>
+</div>
+</section>
+
+<section>
+<div class="cta">
+<div><h2>Recevez les offres avant tout le monde</h2><p class="lead" style="margin:0">Un e-mail par semaine, les meilleures offres, aucun spam.</p></div>
+<div>
+<form id="f"><input id="em" type="email" required placeholder="votre@email.com" aria-label="Votre adresse e-mail"><button class="btn" type="submit">Je m’abonne</button></form>
+<p id="ok" role="status"></p>
+</div>
+</div>
+</section>
+<footer>Arcadia Vault touche une commission sur certains achats effectués via ses liens, sans surcoût pour vous. Les marques citées appartiennent à leurs propriétaires.</footer>
+</div>
+
+<div id="au" role="dialog" aria-modal="true" aria-label="Compte" hidden><form class="box" id="af"><h2 id="at">Connexion</h2><input id="ae" type="email" required placeholder="votre@email.com" aria-label="E-mail"><input id="ap" type="password" required minlength="6" placeholder="Mot de passe" aria-label="Mot de passe"><button class="btn" type="submit" id="as">Se connecter</button><p class="lead" style="margin:0;font-size:.85rem">Démo : votre e-mail reste dans ce navigateur. Un vrai compte demande un service comme Supabase ou Firebase.</p><button class="btn ghost" type="button" id="ac">Fermer</button></form></div>
+<div id="tr" role="dialog" aria-label="Bande-annonce"><canvas id="fx2" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%"></canvas><div id="tc" aria-hidden="true"></div><button class="btn ghost" id="x">Fermer</button><h2 id="trt"></h2><div id="bar"></div></div>
+
+<script>
+// Modifiez ici : remplacez chaque "link" par votre lien d’affiliation.
+const GAMES=[
+{t:"Baldur’s Gate 3",g:"Jeu de rôle",link:"#"},
+{t:"Hades II",g:"Action",link:"#"},
+{t:"Elden Ring",g:"Aventure",link:"#"},
+{t:"Hollow Knight",g:"Exploration",link:"#"},
+{t:"Stardew Valley",g:"Détente",link:"#"},
+{t:"Celeste",g:"Plateforme",link:"#"},
+{t:"Cyberpunk 2077",g:"Science-fiction",link:"#"},
+{t:"Rocket League",g:"Sport",link:"#"}];
+const bg=i=>`linear-gradient(160deg,hsl(${i*47+10} 85% 55%),hsl(${i*47+70} 70% 28%))`;
+const IMG_BASE=""; // Une fois hébergé : mettez "images/" et déposez images/<nom-du-jeu>.jpg (ex. images/hades-ii.jpg)
+const RAW={"Jeu de rôle":"Baldur’s Gate 3;Elden Ring;The Witcher 3;Cyberpunk 2077;Disco Elysium;Divinity: Original Sin 2;Skyrim;Persona 5 Royal;Final Fantasy VII Remake;Dragon Age: Inquisition;Mass Effect Legendary Edition;Pillars of Eternity;Fallout 4;Starfield;Dragon’s Dogma 2","Action":"Hades II;Hades;Devil May Cry 5;DOOM Eternal;Sekiro;Dead Cells;Hi-Fi Rush;God of War;Ghost of Tsushima;Returnal;Bayonetta 3;Nier: Automata;Metal Gear Solid V;Batman: Arkham Knight","Aventure":"Red Dead Redemption 2;The Last of Us Part I;Horizon Zero Dawn;Uncharted 4;A Plague Tale: Requiem;Death Stranding;Life is Strange;Firewatch;Alan Wake 2;Control;Tomb Raider;Assassin’s Creed Odyssey;Spider-Man Remastered;Stray","Indé":"Hollow Knight;Celeste;Stardew Valley;Hollow Knight: Silksong;Cuphead;Undertale;Ori and the Blind Forest;Outer Wilds;Subnautica;Terraria;Balatro;Vampire Survivors;Inscryption;Slay the Spire","Stratégie":"Civilization VI;Age of Empires IV;Total War: Warhammer III;XCOM 2;Crusader Kings III;Frostpunk;Stellaris;Northgard;Into the Breach;Anno 1800;StarCraft II;Humankind;Company of Heroes 3;They Are Billions","Sport et course":"Rocket League;EA Sports FC 25;NBA 2K25;Forza Horizon 5;Gran Turismo 7;F1 24;Mario Kart 8 Deluxe;Dirt Rally 2.0;Descenders;Session: Skate Sim;Trackmania;Riders Republic;eFootball;Wreckfest","Horreur":"Resident Evil 4;Resident Evil Village;Silent Hill 2;Dead Space;Amnesia: The Bunker;Outlast;Phasmophobia;Alien: Isolation;The Evil Within;Dying Light 2;Until Dawn;Layers of Fear;Little Nightmares II;Visage","Coop et multi":"It Takes Two;Helldivers 2;Left 4 Dead 2;Overcooked! 2;Deep Rock Galactic;Fall Guys;Among Us;Valheim;Lethal Company;Apex Legends;Overwatch 2;Fortnite;Counter-Strike 2;Remnant II","Simulation":"Cities: Skylines;Microsoft Flight Simulator;Euro Truck Simulator 2;The Sims 4;Planet Zoo;Satisfactory;Factorio;RimWorld;Kerbal Space Program;PowerWash Simulator;Farming Simulator 25;Cities: Skylines II;Planet Coaster;House Flipper","Plateforme":"Super Meat Boy;Rayman Legends;Sonic Mania;LittleBigPlanet 3;Prince of Persia: The Lost Crown;Trine 4;Ori and the Will of the Wisps;Spelunky 2;Super Mario Odyssey;Crash Bandicoot N. Sane Trilogy;Shovel Knight;A Hat in Time;Psychonauts 2;Donkey Kong Country Returns"};
+const ALL=[];for(const g in RAW)RAW[g].split(";").forEach(t=>ALL.push({t,g,link:"#"}));
+const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const art=o=>IMG_BASE?`<img src="${IMG_BASE}${slug(o.t)}.jpg" alt="" loading="lazy" onerror="this.remove()">`:'';
+const G=document.getElementById('grid'),Q=document.getElementById('q'),CH=document.getElementById('chips'),MORE=document.getElementById('more'),CNT=document.getElementById('cnt');
+let gen='Tous',fav=false,shown=24,list=[],FAV=new Set();
+try{FAV=new Set(JSON.parse(localStorage.getItem('av')||'[]'))}catch(e){}
+document.getElementById('n').textContent=ALL.length;
+['Tous','Mes favoris ♥',...Object.keys(RAW)].forEach(n=>{const b=document.createElement('button');b.className='chip';b.textContent=n;b.onclick=()=>{if(n.startsWith('Mes'))fav=!fav;else gen=n;sync();filt()};CH.appendChild(b)});
+function sync(){[...CH.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent.startsWith('Mes')?fav:b.textContent===gen))}
+function filt(){const q=Q.value.trim().toLowerCase();list=ALL.filter(o=>(gen==='Tous'||o.g===gen)&&(!fav||FAV.has(o.t))&&o.t.toLowerCase().includes(q));shown=24;draw()}
+function draw(){G.innerHTML='';list.slice(0,shown).forEach(o=>G.appendChild(card(o)));CNT.textContent=list.length+' jeu'+(list.length>1?'x':'');MORE.style.display=shown<list.length?'':'none'}
+function card(o){const i=o.i??ALL.indexOf(o),c=document.createElement('article');c.className='card';
+c.innerHTML=`<div class="art" style="background:${bg(i)}">${art(o)}</div><div class="b"><h3>${o.t}</h3><span>${o.g}</span><div class="r"><a href="${o.link}" rel="sponsored noopener">Voir l’offre</a><button class="hb" type="button" aria-label="Favori" aria-pressed="${FAV.has(o.t)}">${FAV.has(o.t)?'♥':'♡'}</button></div></div>`;
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;c.style.setProperty('--cy',(px-.5)*16+'deg');c.style.setProperty('--cx',-(py-.5)*16+'deg');c.style.setProperty('--gx',px*100+'%');c.style.setProperty('--gy',py*100+'%')});
+c.addEventListener('pointerleave',()=>{c.style.setProperty('--cx','0deg');c.style.setProperty('--cy','0deg')});
+c.querySelector('.hb').onclick=e=>{const b=e.currentTarget;FAV.has(o.t)?FAV.delete(o.t):FAV.add(o.t);try{localStorage.setItem('av',JSON.stringify([...FAV]))}catch(x){}b.textContent=FAV.has(o.t)?'♥':'♡';b.setAttribute('aria-pressed',FAV.has(o.t));if(fav)filt()};
+return c}
+Q.oninput=filt;MORE.onclick=()=>{shown+=24;draw()};
+document.getElementById('rnd').onclick=()=>{const o=ALL[Math.random()*ALL.length|0];gen='Tous';fav=false;Q.value=o.t;sync();filt();G.scrollIntoView({behavior:'smooth',block:'center'})};
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&shown<list.length){shown+=24;draw()}}).observe(MORE);
+function fly3d(){const box=document.getElementById('tc');box.innerHTML='';if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+for(let k=0;k<20;k++){const o=ALL[Math.random()*ALL.length|0],e=document.createElement('div');e.className='tcard';e.style.background=bg(ALL.indexOf(o));e.innerHTML=art(o)+`<b>${o.t}</b>`;box.appendChild(e);
+const x=(Math.random()-.5)*innerWidth*.9,y=(Math.random()-.5)*innerHeight*.7,r=(Math.random()-.5)*50;
+e.animate([{transform:`translate3d(${x*.3}px,${y*.3}px,-2600px) rotateY(${r}deg)`,opacity:0},{opacity:1,offset:.25},{transform:`translate3d(${x*1.3}px,${y*1.3}px,500px) rotateY(${r*1.5}deg)`,opacity:0}],{duration:2600,delay:k*640,fill:'both',easing:'ease-in'})}}
+const ring=document.getElementById('ring'),grid=document.createElement('div');
+GAMES.forEach((o,i)=>{
+ const a=document.createElement('a');a.className='gc';a.href=o.link;a.style.cssText=`--i:${i};background:${bg(i)}`;
+ a.innerHTML=art(o)+`<i class="sh"></i><small>${o.g}</small><b>${o.t}</b>`;ring.appendChild(a);
+ const c=document.createElement('article');c.className='card';
+ c.innerHTML=`<div class="art" style="background:${bg(i)}"></div><div class="b"><h3>${o.t}</h3><span>${o.g}</span><a href="${o.link}" rel="sponsored noopener">Voir sur la boutique officielle</a></div>`;
+ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--cy',((e.clientX-r.left)/r.width-.5)*14+'deg');c.style.setProperty('--cx',-((e.clientY-r.top)/r.height-.5)*14+'deg')});
+ c.addEventListener('pointerleave',()=>{c.style.setProperty('--cx','0deg');c.style.setProperty('--cy','0deg')});
+ grid.appendChild(c);
+});
+filt();
+const st=document.getElementById('stage'),tl=document.getElementById('tilt');
+st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect();tl.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*30+'deg');tl.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*16+'deg')});
+st.addEventListener('pointerleave',()=>{tl.style.setProperty('--rx','0deg');tl.style.setProperty('--ry','0deg')});
+const PAGES={tech:{n:"Tech et gadgets",l:"Du matériel utile pour le travail, les jeux et le quotidien.",R:{"Audio":"Casque Bluetooth à réduction de bruit;Écouteurs sans fil;Enceinte portable;Micro USB pour streamer","Ordinateur":"Souris sans fil;Clavier mécanique;Support d’ordinateur portable;Disque SSD externe","Maison connectée":"Ampoules connectées;Prise intelligente;Caméra de surveillance;Batterie externe"}},
+formations:{n:"Formations en ligne",l:"Apprendre une compétence est le meilleur investissement.",R:{"Numérique":"Apprendre à coder;Montage vidéo;Création de sites web;Design graphique","Langues":"Anglais;Espagnol;Japonais","Business":"Marketing digital;Photographie;Gestion de projet"}},
+logiciels:{n:"Logiciels et VPN",l:"Les outils qui facilitent la vie en ligne.",R:{"Sécurité":"VPN;Antivirus;Gestionnaire de mots de passe","Création":"Montage vidéo;Retouche photo;Musique et son","Web":"Hébergement de site;Nom de domaine;Création de boutique en ligne"}},
+voyages:{n:"Voyages",l:"Réservez malin, partez léger.",R:{"Réserver":"Hôtels;Vols;Locations de voiture","Sur place":"Visites guidées;Billets d’attractions;Cartes SIM de voyage","Avant de partir":"Assurance voyage;Valises et sacs;Adaptateurs de prise"}}};
+function renderPage(h){const P=PAGES[h],el=document.getElementById('pg');let k=0;el.innerHTML=`<h2>${P.n}</h2><p class="lead">${P.l}</p>`;
+for(const g in P.R){const t3=document.createElement('h3'),gr=document.createElement('div');t3.textContent=g;t3.style.margin='2rem 0 1rem';gr.className='grid';P.R[g].split(';').forEach(t=>gr.appendChild(card({t,g,link:'#',i:k++*3+h.length})));el.append(t3,gr)}}
+const RUB=[["jeux","Jeux vidéo","140 jeux à explorer"],["tech","Tech et gadgets","Audio, ordinateur, maison"],["formations","Formations","Coder, langues, créer"],["logiciels","Logiciels et VPN","Des outils pour tout faire"],["voyages","Voyages","Hôtels, vols, activités"]];
+RUB.forEach(([id,n,d],i)=>{const a=document.createElement('a');a.className='card rub';a.href='#'+id;a.innerHTML=`<div class="art" style="background:${bg(i*2+1)}"></div><div class="b"><h3>${n}</h3><span>${d}</span></div>`;document.getElementById('rub').appendChild(a)});
+function route(){const h=location.hash.slice(1)||'accueil',k=PAGES[h]?'p':(h==='jeux'?'jeux':'accueil');
+document.querySelectorAll('.view').forEach(v=>v.hidden=v.dataset.v!==k);if(k==='p')renderPage(h);
+document.querySelectorAll('.nl').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+(k==='accueil'?'accueil':h)?'page':'false'));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+let U=null;try{U=localStorage.getItem('au')}catch(e){}
+const AU=document.getElementById('au'),AB=document.getElementById('ab'),SB=document.getElementById('sb');
+function authUI(){AB.textContent=U?U.split('@')[0]+' · Quitter':'Connexion';SB.hidden=!!U}
+function openAu(m){document.getElementById('at').textContent=m==='in'?'Connexion':'Créer un compte';document.getElementById('as').textContent=m==='in'?'Se connecter':'Je m’inscris';AU.hidden=false;document.getElementById('ae').focus()}
+AB.onclick=()=>{if(U){U=null;try{localStorage.removeItem('au')}catch(e){}authUI()}else openAu('in')};SB.onclick=()=>openAu('up');
+document.getElementById('ac').onclick=()=>AU.hidden=true;addEventListener('keydown',e=>{if(e.key==='Escape')AU.hidden=true});
+document.getElementById('af').onsubmit=e=>{e.preventDefault();U=document.getElementById('ae').value;try{localStorage.setItem('au',U)}catch(x){}AU.hidden=true;e.target.reset();authUI()};authUI();
+const TL=["$ arcadia chercher --offres","✔ 140 jeux et 4 rubriques de bons plans","✔ liens officiels, zéro surcoût","$ _"];
+(function ty(l=0,c=0){const tt=document.getElementById('tt');if(l>=TL.length)return;if(matchMedia('(prefers-reduced-motion:reduce)').matches){tt.textContent=TL.join('\n');return}
+tt.textContent=TL.slice(0,l).join('\n')+(l?'\n':'')+TL[l].slice(0,c);setTimeout(()=>c<TL[l].length?ty(l,c+1):ty(l+1,0),c<TL[l].length?28:380)})();
+// Bande-annonce
+const tr=document.getElementById('tr'),trt=document.getElementById('trt');
+const LINES=["Bienvenue dans la vault.","Des milliers d’heures de jeu.","Des offres pour tous vos projets.","Tech, formations, logiciels, voyages.","Chaque offre, choisie à la main.","Un clic. La boutique officielle.","Zéro surcoût. Que du bon plan.","Arcadia Vault."];
+let timer,tv=0;const bar=document.getElementById('bar'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fly(cv,spd){const x=cv.getContext('2d'),S=[];let W=0,H=0;
+for(let i=0;i<240;i++)S.push({x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()});
+function f(){requestAnimationFrame(f);const d=devicePixelRatio,w=cv.clientWidth*d|0;if(!w)return;
+if(w!==W){W=cv.width=w;H=cv.height=cv.clientHeight*d|0}
+x.clearRect(0,0,W,H);x.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue('--ac2').trim()||'#3de0ff';x.lineCap='round';
+const v=spd(),k=Math.max(W,H)*.15;
+for(const s of S){const z0=s.z;s.z-=.004*v;if(s.z<.03){s.x=Math.random()*2-1;s.y=Math.random()*2-1;s.z=1;continue}
+x.globalAlpha=1-s.z;x.lineWidth=(1.2-s.z)*2.2*d;x.beginPath();x.moveTo(W/2+s.x/z0*k,H/2+s.y/z0*k);x.lineTo(W/2+s.x/s.z*k,H/2+s.y/s.z*k);x.stroke()}}
+f()}
+fly(document.getElementById('fx'),()=>RM?0:.35);
+fly(document.getElementById('fx2'),()=>RM?0:tv);
+function show(n){trt.style.animation='none';void trt.offsetWidth;trt.style.animation='';trt.textContent=LINES[n]}
+function stop(){clearInterval(timer);tv=0;tr.classList.remove('on');document.getElementById('tc').innerHTML=''}
+document.getElementById('play').onclick=()=>{let n=0;tr.classList.add('on');tv=1;bar.style.animation='none';void bar.offsetWidth;bar.style.animation='';show(0);fly3d();document.getElementById('x').focus();
+ timer=setInterval(()=>{n++;if(n<LINES.length){show(n);tv+=1.4}else stop()},1900)};
+document.getElementById('x').onclick=stop;
+try{if(!localStorage.getItem('seen')&&(location.hash.slice(1)||'accueil')==='accueil'){localStorage.setItem('seen','1');setTimeout(()=>document.getElementById('play').click(),700)}}catch(e){}
+addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Merci ! Vous êtes sur la liste.';e.target.reset()});
+</script>
+</body>
+</html>
